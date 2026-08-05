@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "promptui": {
+      "type": "http",
+      "url": "https://www.promptui.co/api/mcp",
+      "headers": {
+        "Authorization": "Bearer {{PROMPTUI_API_KEY}}"
+      }
+    }
+  }
+}

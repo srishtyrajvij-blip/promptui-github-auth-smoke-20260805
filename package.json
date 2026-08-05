@@ -1,0 +1,26 @@
+{
+  "name": "promptui-github-auth-smoke-20260805",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start"
+  },
+  "dependencies": {
+    "next": "^14.2.0",
+    "react": "^18.3.0",
+    "react-dom": "^18.3.0",
+    "eslint": "latest",
+    "eslint-config-next": "latest",
+    "lucide-react": "latest",
+    "node:assert": "latest",
+    "node:fs": "latest",
+    "node:test": "latest"
+  },
+  "devDependencies": {
+    "typescript": "^5.4.0",
+    "@types/node": "^20.14.0",
+    "@types/react": "^18.3.0"
+  }
+}
